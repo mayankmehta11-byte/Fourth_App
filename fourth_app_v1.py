@@ -5,7 +5,7 @@ import time
 
 # Set page configuration
 st.set_page_config(
-    page_title="Quote Generator",
+    page_title="Quote Generator - Good, Bad, and Ugly",
     page_icon="✨",
     layout="centered"
 )
