@@ -87,7 +87,7 @@ def generate_quote(input_text, api_key, quote_type="motivational"):
 
 def main():
     # App title and description
-    st.title("✨ Quote Generator")
+    st.title("✨ Quote Generator - Good, Bad, and Ugly")
     st.markdown("Transform any text into an inspiring motivational quote or a humorous demotivational quote using AI!")
     
     # Sidebar for API key input
